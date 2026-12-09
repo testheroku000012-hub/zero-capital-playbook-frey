@@ -35,8 +35,8 @@ LINES = (
     ),
     (
         "H24-72 10 studios x 5 deposits x $10 = $500, paid daily by "
-        "Wise/Stripe as deposits clear. Under 5 deposits, they pay $0 and "
-        "keep the page: they risk nothing, you risk time only."
+        "Wise/Stripe as deposits clear. Guarantee cohort-wide: under 5 "
+        "deposits total, all fees refunded, pages kept free."
     ),
 )
 
